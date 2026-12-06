@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: app-sergio
+data:
+  DB_HOST: "postgres-service.db-sergio.svc.cluster.local"
+  DB_PORT: "5432"
+  DB_NAME: "mensagens_db"
+  API_HOST: "0.0.0.0"
+  API_PORT: "5000"
